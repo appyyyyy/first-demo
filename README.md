@@ -1,2 +1,4 @@
 # first-demo
-My first GIT repo
+My first GIT repo.
+Author - Akshit Malik
+
